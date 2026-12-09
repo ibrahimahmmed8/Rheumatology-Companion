@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 
-const STORAGE_KEY = "rheumRevise_v1";
+const STORAGE_KEY = "rheumRevise_v2";
 const LETTERS = ["A","B","C","D","E"];
 
 /* ---------- persistence ---------- */
@@ -13,6 +13,13 @@ function loadState(){
   try{
     const raw = localStorage.getItem(STORAGE_KEY);
     if(raw) return JSON.parse(raw);
+    // Question IDs now refer to a revised bank. Start fresh question statistics,
+    // but carry forward the user's existing light/dark theme preference.
+    const previousRaw = localStorage.getItem("rheumRevise_v1");
+    if(previousRaw){
+      const previous = JSON.parse(previousRaw);
+      return { perQuestion:{}, lastSession:null, theme:previous.theme || null };
+    }
   }catch(e){ /* ignore corrupt state */ }
   return { perQuestion:{}, lastSession:null, theme:null };
 }

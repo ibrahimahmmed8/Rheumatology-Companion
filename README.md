@@ -1,6 +1,6 @@
 # Rheum Revise — Rheumatology SCE question bank
 
-A self-contained revision app built from your `Rheumatology_SCE_BOF.pdf`: **455 questions**,
+A self-contained revision app built from your `Rheumatology_SCE_BOF.pdf`: **467 questions**,
 auto-sorted into 15 disease/topic categories, with three ways to study plus a flagged/missed
 review queue. No account, no server — everything runs in the browser and your progress is
 saved on your own device.
@@ -52,7 +52,7 @@ Open your GitHub Pages URL in **Chrome on Android**:
 - Tap the **⋮** menu → **"Add to Home screen"** / **"Install app"**.
 - It installs with its own icon and opens full-screen, like a native app — no address bar.
 - After the first load it keeps working **offline** (the service worker caches everything,
-  including all 455 questions).
+  including all 467 questions).
 
 This is a Progressive Web App (PWA): it behaves like an Android app without needing the Play
 Store, and there's nothing to approve or review.

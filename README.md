@@ -12,7 +12,7 @@ saved on your own device.
 | `index.html` | App shell and screen templates |
 | `style.css` | Visual design (light + dark, calm teal/pine palette) |
 | `app.js` | All app logic — quiz engine, scoring, progress storage |
-| `data.js` | The 455 questions, options, answers and explanations, extracted from your PDF |
+| `data.js` | The 467 questions, options, answers and explanations, extracted from your PDF |
 | `manifest.json` | Makes the app installable on Android/iOS/desktop |
 | `sw.js` | Service worker — caches everything so it works fully offline after first load |
 | `icons/` | App icons |

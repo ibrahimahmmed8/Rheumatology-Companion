@@ -1,6 +1,6 @@
 // Rheum Revise — offline cache.
 // Bump CACHE_NAME whenever any cached file changes, to push an update.
-const CACHE_NAME = "rheum-revise-v6";
+const CACHE_NAME = "rheum-revise-v7";
 const ASSETS = [
   "./",
   "./index.html",

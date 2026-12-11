@@ -785,7 +785,7 @@ const QUESTIONS = [
   },
   {
     "id": 57,
-    "s": "What are Janus kinases (JAKs), and why does their inhibition have broad effects?",
+    "s": "Which description best defines Janus kinases (JAKs)?",
     "o": [
       "Secreted immunoglobulins that circulate and directly neutralise TNF",
       "Nuclear transcription factors that directly bind DNA",
@@ -911,7 +911,7 @@ const QUESTIONS = [
   },
   {
     "id": 66,
-    "s": "A 58-year-old woman taking methotrexate 20 mg weekly is prescribed trimethoprim for a urinary tract infection. Ten days later she presents with mouth ulcers, bruising and a neutrophil count of 0.4 x 10^9/L. What is the most likely explanation and management?",
+    "s": "A patient taking methotrexate develops severe mucositis and neutropenia after trimethoprim is prescribed. What is the most appropriate immediate management?",
     "o": [
       "Coincidental viral infection, requiring supportive care only",
       "Stop methotrexate, admit for urgent assessment and give folinic acid rescue",
@@ -1023,7 +1023,7 @@ const QUESTIONS = [
   },
   {
     "id": 74,
-    "s": "A woman of reproductive potential is starting intravenous cyclophosphamide for organ-threatening vasculitis. Which major toxicity should be discussed, and what should be considered before treatment?",
+    "s": "Which important treatment-related risk should be discussed before intravenous cyclophosphamide?",
     "o": [
       "Peripheral neuropathy requiring routine nerve-conduction studies",
       "Retinal toxicity requiring annual ophthalmology review",
@@ -1541,7 +1541,7 @@ const QUESTIONS = [
   },
   {
     "id": 111,
-    "s": "What is the usual perioperative approach to methotrexate and to a subcutaneous TNF inhibitor in a patient with RA having an elective joint replacement?",
+    "s": "What is the recommended perioperative management of methotrexate and a subcutaneous TNF inhibitor in a patient with RA undergoing elective joint replacement?",
     "o": [
       "Stop methotrexate 2 weeks before surgery routinely, without reviewing renal function or disease",
       "Continue the biologic unchanged through the perioperative period without weighing infection risk",
@@ -1695,7 +1695,7 @@ const QUESTIONS = [
   },
   {
     "id": 122,
-    "s": "What is the role of conventional synthetic DMARDs and of long-term oral glucocorticoids in axial SpA?",
+    "s": "Which statement about conventional synthetic DMARDs and long-term systemic glucocorticoids in axial spondyloarthritis is correct?",
     "o": [
       "Hydroxychloroquine, sulfasalazine and azathioprine are all effective for axial disease",
       "Long-term oral GC are recommended to suppress axial inflammation when NSAIDs fail",
@@ -1919,7 +1919,7 @@ const QUESTIONS = [
   },
   {
     "id": 138,
-    "s": "What are the seven criteria for minimal disease activity (MDA) in psoriatic arthritis, and how many must be met?",
+    "s": "What threshold defines minimal disease activity in psoriatic arthritis?",
     "o": [
       "4 of 7 domains met, with RF negativity mandatory for MDA",
       "Minimal disease activity requires at least 5 of the 7 criteria.",
@@ -2311,7 +2311,7 @@ const QUESTIONS = [
   },
   {
     "id": 166,
-    "s": "What is the first-line pharmacological option for knee OA and for symptomatic hand OA?",
+    "s": "Which pharmacological treatment is recommended first-line for symptomatic knee and hand osteoarthritis?",
     "o": [
       "Oral paracetamol taken regularly, as first-line",
       "Oral strong opioids, for short-term flare control",
@@ -2479,7 +2479,7 @@ const QUESTIONS = [
   },
   {
     "id": 178,
-    "s": "How do you distinguish frozen shoulder from subacromial pain, and how do treatment options compare?",
+    "s": "Which clinical finding best distinguishes frozen shoulder from subacromial pain?",
     "o": [
       "Frozen shoulder causes global restriction of active and passive movement; subacromial pain usually preserves passive range.",
       "Frozen shoulder restricts active and passive movement; subacromial pain preserves passive range.",
@@ -2843,7 +2843,7 @@ const QUESTIONS = [
   },
   {
     "id": 204,
-    "s": "A 72-year-old woman has a painful acute L1 osteoporotic compression fracture. What does early management involve, and when is vertebral augmentation appropriate?",
+    "s": "What is the appropriate initial management of an acute osteoporotic vertebral compression fracture?",
     "o": [
       "Analgesia and mobilisation; consider augmentation only for persistent severe pain",
       "Long-term daily calcitonin for pain control",
@@ -2899,7 +2899,7 @@ const QUESTIONS = [
   },
   {
     "id": 208,
-    "s": "What is first-line pharmacological treatment for most postmenopausal women with osteoporosis, and which counselling point is essential for oral alendronate?",
+    "s": "What is the usual first-line pharmacological treatment for most postmenopausal women with osteoporosis?",
     "o": [
       "Raloxifene, with no particular administration instructions",
       "Denosumab by subcutaneous injection every 6 months, with no fasting requirement",
@@ -2941,7 +2941,7 @@ const QUESTIONS = [
   },
   {
     "id": 211,
-    "s": "A woman on alendronate for 8 years has 2 months of dull thigh pain. Which rare complications are linked to long-term antiresorptives, and what should be done?",
+    "s": "What complication should be suspected in a patient taking long-term bisphosphonates who develops new thigh pain?",
     "o": [
       "Statin-induced myopathy; check CK and stop the statin",
       "Reassurance, since thigh pain is a common benign effect of bisphosphonates",
@@ -3025,7 +3025,7 @@ const QUESTIONS = [
   },
   {
     "id": 217,
-    "s": "How is Paget’s disease monitored and treated, comparing symptomatic femoral disease with ALP 310 U/L versus incidental asymptomatic pelvic disease with mildly raised ALP?",
+    "s": "How should asymptomatic Paget disease with mildly raised alkaline phosphatase generally be managed?",
     "o": [
       "ALP should be normalised in everyone with Paget’s disease using repeated zoledronic acid",
       "Calcium levels are the primary marker of disease activity, not ALP",
@@ -3193,7 +3193,7 @@ const QUESTIONS = [
   },
   {
     "id": 229,
-    "s": "Which serological pattern predicts an impending renal flare in quiescent SLE, and how should a modest isolated rise in anti-dsDNA without clinical change be managed?",
+    "s": "How should an isolated rise in anti-dsDNA without clinical change be managed in a patient with SLE?",
     "o": [
       "Rising anti-dsDNA alone, with complement unchanged, is more predictive than the combined pattern",
       "Rising anti-dsDNA plus falling complement predicts flare; monitor isolated serological activity.",
@@ -3305,7 +3305,7 @@ const QUESTIONS = [
   },
   {
     "id": 237,
-    "s": "What is the initial therapy for class IV lupus nephritis (proteinuria 3.2 g/day, creatinine 98 micromol/L), and what is the low-dose (Euro-Lupus) cyclophosphamide regimen?",
+    "s": "What is an accepted induction regimen for class IV lupus nephritis?",
     "o": [
       "Oral prednisolone alone, with no steroid-sparing agent, continued long-term",
       "Glucocorticoids plus HCQ and MMF or Euro-Lupus cyclophosphamide.",
@@ -3487,7 +3487,7 @@ const QUESTIONS = [
   },
   {
     "id": 250,
-    "s": "Which laboratory tests form the antiphospholipid antibody criteria, and why must positive results be repeated?",
+    "s": "Which tests comprise the antiphospholipid-antibody laboratory criteria?",
     "o": [
       "Anti-dsDNA and anti-Sm antibodies, repeated at least 12 weeks apart",
       "ANA and complement levels, repeated at least 6 weeks apart",
@@ -3543,7 +3543,7 @@ const QUESTIONS = [
   },
   {
     "id": 254,
-    "s": "A woman with persistent antiphospholipid antibodies has a first unprovoked DVT. What is the recommended long-term anticoagulation, and which anticoagulant should be avoided if she is triple- positive?",
+    "s": "What is the preferred long-term anticoagulation for thrombotic antiphospholipid syndrome?",
     "o": [
       "Warfarin anticoagulation alone is wrong phrasing of the correct concept",
       "Switch to a DOAC after an initial period of warfarin, once stable",
@@ -3669,7 +3669,7 @@ const QUESTIONS = [
   },
   {
     "id": 263,
-    "s": "Which clinical phenotypes are associated with anti-centromere, anti-Scl-70 and anti-RNA polymerase III antibodies?",
+    "s": "Which pattern of autoantibody–phenotype associations is characteristic of systemic sclerosis?",
     "o": [
       "Anti-centromere: limited/late PAH; Scl-70: diffuse/ILD; RNA polymerase III: renal crisis.",
       "Anti-centromere: diffuse disease with early renal crisis. Anti-Scl-70: limited disease with late PAH",
@@ -3711,7 +3711,7 @@ const QUESTIONS = [
   },
   {
     "id": 266,
-    "s": "Which patients are at greatest risk of scleroderma renal crisis, how is renal crisis treated, and what is the role of prophylactic ACE inhibition?",
+    "s": "Which approach is recommended for the management of scleroderma renal crisis?",
     "o": [
       "Highest risk: longstanding limited cutaneous disease with anti-centromere antibody; avoid ACE",
       "ACE inhibitors are given prophylactically to all anti-RNA polymerase III-positive patients",
@@ -3935,7 +3935,7 @@ const QUESTIONS = [
   },
   {
     "id": 282,
-    "s": "How is xerostomia managed according to residual gland function, and which dental complication is particularly important?",
+    "s": "Which approach best manages xerostomia in Sjögren disease?",
     "o": [
       "Pilocarpine prescribed routinely, without checking residual salivary gland function",
       "Stimulate residual salivary function; consider pilocarpine/cevimeline and high-fluoride dental prevention.",
@@ -4019,7 +4019,7 @@ const QUESTIONS = [
   },
   {
     "id": 288,
-    "s": "What are the typical clinical features of inflammatory myopathy, and which rash is characteristic of dermatomyositis?",
+    "s": "Which skin findings are characteristic of dermatomyositis?",
     "o": [
       "Symmetrical small-joint synovitis with morning stiffness over an hour",
       "Asymmetric distal weakness with sparing of facial muscles",
@@ -4201,7 +4201,7 @@ const QUESTIONS = [
   },
   {
     "id": 301,
-    "s": "What is the significance of myositis-associated antibodies (such as anti-PM/Scl, anti-Ku and anti-U1- RNP) compared with myositis-specific antibodies?",
+    "s": "What is the clinical significance of myositis-associated antibodies compared with myositis-specific antibodies?",
     "o": [
       "They are more specific than myositis-specific antibodies for predicting malignancy",
       "They indicate a worse prognosis than myositis-specific antibodies",
@@ -4271,7 +4271,7 @@ const QUESTIONS = [
   },
   {
     "id": 306,
-    "s": "How should glucocorticoids be tapered once GCA is controlled, and what is added for a patient who relapses twice below 15 mg daily?",
+    "s": "Which steroid-sparing treatment should be considered in a patient with relapsing giant cell arteritis?",
     "o": [
       "Taper to 7.5 mg/day within 1 month, stopping by 6 months whether or not symptoms relapse",
       "Add etanercept specifically for relapsing disease",
@@ -4341,7 +4341,7 @@ const QUESTIONS = [
   },
   {
     "id": 311,
-    "s": "Which features are required to classify polymyalgia rheumatica, and what does shoulder ultrasound typically show?",
+    "s": "Which clinical features are required to support classification of polymyalgia rheumatica?",
     "o": [
       "Age 40 or over, unilateral shoulder pain and normal inflammatory markers",
       "PMR: age ≥50, bilateral shoulder pain and raised ESR/CRP; ultrasound supports bursitis/tenosynovitis.",
@@ -4425,7 +4425,7 @@ const QUESTIONS = [
   },
   {
     "id": 317,
-    "s": "How should Behcet’s posterior uveitis or retinal vasculitis be treated, and how does management change when it is sight-threatening?",
+    "s": "What is the recommended treatment for sight-threatening posterior uveitis in Behçet disease?",
     "o": [
       "Topical steroids are sufficient for posterior uveitis, since it rarely threatens sight",
       "Observation, since Behcet’s uveitis typically resolves spontaneously without treatment",
@@ -4467,7 +4467,7 @@ const QUESTIONS = [
   },
   {
     "id": 320,
-    "s": "Which ANCA specificity is most strongly associated with GPA, and which features best distinguish GPA from MPA?",
+    "s": "Which ANCA specificity and clinical pattern favour granulomatosis with polyangiitis over microscopic polyangiitis?",
     "o": [
       "MPO-ANCA (p-ANCA) in GPA, with granulomatous disease more typical of MPA",
       "ANCA status does not help distinguish GPA from MPA",
@@ -4579,9 +4579,9 @@ const QUESTIONS = [
   },
   {
     "id": 328,
-    "s": "What proportion of EGPA patients are ANCA-positive, what is a leading cause of death, and what treats relapsing non-organ-threatening EGPA that relapses below 10 mg prednisolone?",
+    "s": "Which targeted treatment is recommended for relapsing non-organ-threatening eosinophilic granulomatosis with polyangiitis?",
     "o": [
-      "EGPA: 30–40% MPO-ANCA; cardiac disease drives mortality; mepolizumab treats relapsing non-organ-threatening disease.",
+      "Mepolizumab for relapsing non-organ-threatening EGPA",
       "Over 90% are ANCA-positive (usually PR3); renal failure is the leading cause of death",
       "EGPA is not thought to involve the heart, unlike GPA and MPA",
       "Oral corticosteroids are used for relapsing disease, with no role for biologics",
@@ -4607,10 +4607,10 @@ const QUESTIONS = [
   },
   {
     "id": 330,
-    "s": "A man has testicular pain, mononeuritis multiplex, livedo, hypertension and renal and mesenteric microaneurysms on angiography, ANCA-negative and HBsAg-positive. What distinguishes PAN from AAV, and how is HBV-PAN treated?",
+    "s": "Which vascular pattern helps distinguish polyarteritis nodosa from ANCA-associated vasculitis?",
     "o": [
       "PAN causes glomerulonephritis identical to MPA; HBV-PAN is treated with prolonged cyclophosphamide",
-      "HBV-PAN: medium-vessel microaneurysms without GN/pulmonary capillaritis; treat with antivirals, brief GC and plasma exchange.",
+      "Medium-vessel microaneurysms without glomerulonephritis or pulmonary capillaritis",
       "PAN affects small vessels and capillaries, causing pulmonary haemorrhage",
       "HBV-PAN is treated with long-term glucocorticoids and cyclophosphamide, deferring antiviral therapy",
       "PAN and AAV are distinguished by ANCA status alone, despite identical vessel involvement"
@@ -4719,11 +4719,11 @@ const QUESTIONS = [
   },
   {
     "id": 338,
-    "s": "A 9-year-old has livedo racemosa, recurrent fevers, two lacunar strokes and mesenteric aneurysms suggesting polyarteritis nodosa, along with mild hypogammaglobulinaemia. Which test and treatment are most appropriate?",
+    "s": "Which test should be used to confirm suspected DADA2 in this child?",
     "o": [
       "NLRP3 sequencing with IL-1 blockade",
       "Antiphospholipid antibody testing, treating with anticoagulation",
-      "Test ADA2 activity/genetics; treat with TNF inhibition",
+      "ADA2 enzyme activity and genetic testing",
       "ANCA testing with cyclophosphamide",
       "ANCA testing, treating with cyclophosphamide"
     ],
@@ -4789,10 +4789,10 @@ const QUESTIONS = [
   },
   {
     "id": 343,
-    "s": "A woman has a destructive DIP-predominant arthritis and red-brown ‘coral bead’ papules around the nail folds and on the face. What is the diagnosis, and what must be screened for?",
+    "s": "What is the most likely diagnosis in a patient with destructive DIP arthritis and coral-bead papules?",
     "o": [
       "Rheumatoid arthritis, requiring methotrexate",
-      "Multicentric reticulohistiocytosis; underlying malignancy",
+      "Multicentric reticulohistiocytosis",
       "Systemic sclerosis with digital ulcers",
       "Psoriatic arthritis mutilans, unrelated to any systemic screening",
       "Gout, confirmed by synovial fluid crystals"
@@ -5069,7 +5069,7 @@ const QUESTIONS = [
   },
   {
     "id": 363,
-    "s": "A 7-year-old with polyarticular JIA needs methotrexate. What is the usual dose and route?",
+    "s": "What is the usual weekly methotrexate regimen for polyarticular juvenile idiopathic arthritis?",
     "o": [
       "20-25 mg/m2 weekly, by mouth",
       "A fixed dose of 7.5 mg weekly, without adjusting for body size",
@@ -5083,10 +5083,10 @@ const QUESTIONS = [
   },
   {
     "id": 364,
-    "s": "A boy with systemic JIA develops persistent fever, hepatosplenomegaly and confusion, with ferritin rising to 12,000 micrograms/L while platelets, ESR and fibrinogen fall. What is the diagnosis, and what is first-line treatment?",
+    "s": "What is the diagnosis in a child with systemic JIA who develops persistent fever, confusion, rapidly rising ferritin and falling platelets?",
     "o": [
       "Sepsis with disseminated intravascular coagulation; broad-spectrum antibiotics alone",
-      "MAS: urgent high-dose glucocorticoids plus anakinra; add ciclosporin if severe/refractory.",
+      "Macrophage activation syndrome (MAS)",
       "Simple viral hepatitis with reactive hepatosplenomegaly",
       "Catastrophic antiphospholipid syndrome; anticoagulation and plasma exchange",
       "Lymphoma; urgent oncology referral and biopsy"
@@ -5223,13 +5223,13 @@ const QUESTIONS = [
   },
   {
     "id": 374,
-    "s": "A woman has urticarial lesions lasting more than 24 hours that leave bruising, with arthralgia, low C3, C4 and C1q, and anti-C1q antibodies. Which diagnosis best fits, and what associations should be sought?",
+    "s": "What is the most likely diagnosis in a patient with persistent urticarial lesions, low complement and anti-C1q antibodies?",
     "o": [
       "Chronic spontaneous urticaria, treated without further investigation",
       "Schnitzler syndrome, requiring a search for monoclonal IgM",
       "Adult-onset Still’s disease, requiring ferritin and a search for an evanescent rash",
       "CAPS, requiring NLRP3 genetic testing",
-      "Hypocomplementaemic urticarial vasculitis; associations include SLE and obstructive lung disease"
+      "Hypocomplementaemic urticarial vasculitis"
     ],
     "a": 4,
     "e": "Urticarial vasculitis lesions persist beyond 24 hours, may burn/hurt, and leave pigmentation (unlike chronic spontaneous urticaria, which lasts <24h and is antihistamine-responsive). The hypocomplementaemic form overlaps with SLE and can cause COPD-like lung disease, angioedema, GN and uveitis; skin biopsy shows leucocytoclastic vasculitis. Screen for SLE, HCV, malignancy and COPD.",
@@ -5251,12 +5251,12 @@ const QUESTIONS = [
   },
   {
     "id": 376,
-    "s": "A previously well man has a hot swollen knee and fever. Which organism most commonly causes native joint septic arthritis in adults, and what is the initial management if he has no prosthesis, MRSA risk or penicillin allergy?",
+    "s": "Which organism is the most common cause of native-joint septic arthritis in adults?",
     "o": [
       "Neisseria gonorrhoeae; start IV ceftriaxone empirically in this age group",
       "Coagulase-negative staphylococci; start oral flucloxacillin",
       "Mycobacterium tuberculosis; await culture before any antibiotic",
-      "S. aureus; aspirate, culture and start IV flucloxacillin",
+      "Staphylococcus aureus",
       "Streptococcus pyogenes; start IV benzylpenicillin"
     ],
     "a": 3,
@@ -5279,7 +5279,7 @@ const QUESTIONS = [
   },
   {
     "id": 378,
-    "s": "A patient with suspected septic arthritis is hypotensive and tachycardic. What is correct regarding aspiration and antibiotics?",
+    "s": "How should antibiotics and resuscitation be managed in a patient with suspected septic arthritis and shock?",
     "o": [
       "Aspirate and await results before starting any antibiotic",
       "Treat the hypotension first, deferring cultures and antibiotics until stable",
@@ -5293,7 +5293,7 @@ const QUESTIONS = [
   },
   {
     "id": 379,
-    "s": "What is the role of joint washout in septic arthritis, and how long should antibiotics continue in uncomplicated S. aureus native-knee infection that improves rapidly after washout?",
+    "s": "What is the usual antibiotic duration for uncomplicated large-joint S. aureus septic arthritis after washout?",
     "o": [
       "Washout is not needed if blood cultures happen to be positive",
       "Drain the joint; typical large-joint antibiotics are 1–2 weeks IV then 2–4 weeks oral.",
@@ -5307,7 +5307,7 @@ const QUESTIONS = [
   },
   {
     "id": 380,
-    "s": "A patient develops a painful, warm, swollen knee after total knee replacement, either 9 months later (clinically stable) or 2 weeks after surgery with wound erythema and fever but a well-fixed implant. What is the first action, and which strategy suits early infection?",
+    "s": "What is the preferred surgical strategy for an acute prosthetic joint infection with a well-fixed implant?",
     "o": [
       "Start empirical broad-spectrum antibiotics immediately in both scenarios, before any aspiration",
       "Assume aseptic loosening in both scenarios, since the implant is stable",
@@ -5321,13 +5321,13 @@ const QUESTIONS = [
   },
   {
     "id": 381,
-    "s": "A 23-year-old sexually active woman has migratory polyarthralgia, tenosynovitis of the wrist and a few painless pustules on her hands. What is the most likely diagnosis and treatment?",
+    "s": "What is the most likely diagnosis in a sexually active patient with migratory polyarthralgia, tenosynovitis and painless pustules?",
     "o": [
       "Reactive arthritis following a recent gastrointestinal infection",
       "Secondary syphilis, requiring a single dose of penicillin",
       "Still’s disease, requiring high-dose glucocorticoids",
       "Brucellosis, requiring prolonged combination antibiotics",
-      "DGI: IV ceftriaxone, STI testing and partner notification/treatment."
+      "Disseminated gonococcal infection (DGI)"
     ],
     "a": 4,
     "e": "The arthritis-dermatitis-tenosynovitis triad is characteristic of DGI; risk factors include women (often asymptomatic mucosal infection), MSM, and terminal complement deficiency (check CH50 after recurrent neisserial infection). Ceftriaxone 1 g IV daily; test for chlamydia, HIV, syphilis and treat partners.",
@@ -5335,13 +5335,13 @@ const QUESTIONS = [
   },
   {
     "id": 382,
-    "s": "A patient presents with a 12-cm expanding erythema migrans rash two weeks after a tick bite. How should erythema migrans and confirmed Lyme arthritis be treated?",
+    "s": "What is the usual treatment duration for Lyme arthritis?",
     "o": [
       "Erythema migrans should not be treated until serology confirms the diagnosis",
       "Erythema migrans requires IV ceftriaxone as first-line, before any oral option",
       "Lyme arthritis should be treated with NSAIDs, without antibiotics",
       "A single dose of doxycycline is sufficient for both erythema migrans and Lyme arthritis",
-      "Treat erythema migrans clinically; Lyme arthritis usually needs 28 days of oral antibiotics."
+      "Lyme arthritis usually requires 28 days of oral antibiotics"
     ],
     "a": 4,
     "e": "A typical expanding EM rash should be treated clinically without awaiting early serology (which is often falsely negative). Confirmed Lyme arthritis usually needs a 28-day oral course; specialist review for persistent effusion or diagnostic uncertainty.",
@@ -5419,10 +5419,10 @@ const QUESTIONS = [
   },
   {
     "id": 388,
-    "s": "A primary school teacher develops sudden symmetrical small-joint polyarthritis two weeks after children in her class had ‘slapped cheeks’. RF is weakly positive. What is the most likely diagnosis and course?",
+    "s": "What is the most likely diagnosis following a slapped-cheek exposure and acute symmetrical small-joint polyarthritis?",
     "o": [
       "Early rheumatoid arthritis; start methotrexate without delay",
-      "Parvovirus B19 arthropathy; self-limiting, confirm with IgM",
+      "Parvovirus B19 arthropathy",
       "Reactive arthritis following a recent infection, requiring NSAIDs for months",
       "Hepatitis B prodrome, requiring antiviral therapy",
       "Rubella arthritis, requiring long-term DMARD therapy"
@@ -5475,13 +5475,13 @@ const QUESTIONS = [
   },
   {
     "id": 392,
-    "s": "How is acute rheumatic fever classified under the revised Jones criteria in a high-incidence community, and how is recurrence prevented?",
+    "s": "Which joint manifestation may count as a major Jones criterion in a high-incidence population?",
     "o": [
       "The original single-tier Jones criteria apply here, whatever the population risk level",
       "Fever and arthralgia on their own are sufficient for diagnosis",
       "Monoarthritis does not count towards the Jones criteria, in any population studied",
       "ASO titre on its own confirms the diagnosis",
-      "High-risk Jones: monoarthritis may be major; benzathine penicillin every 3–4 weeks prevents recurrence."
+      "Monoarthritis may count as a major Jones criterion in high-incidence populations"
     ],
     "a": 4,
     "e": "The revised Jones criteria lower thresholds for moderate/high-risk populations (monoarthritis/polyarthralgia as major criteria; fever >=38C and ESR >=30 as minor). Secondary prophylaxis is the most effective way to prevent recurrent ARF and progressive valve disease; duration depends on carditis severity (typically >=10 years or into adulthood, longer with moderate/severe carditis).",
@@ -5503,11 +5503,11 @@ const QUESTIONS = [
   },
   {
     "id": 394,
-    "s": "A 40-year-old shepherd who drinks unpasteurised goat’s milk has undulant fevers, night sweats and unilateral buttock pain. MRI shows unilateral sacroiliitis with an adjacent effusion. What is the most likely diagnosis and treatment?",
+    "s": "What is the most likely diagnosis in a shepherd with undulant fever and sacroiliitis after unpasteurised goat’s milk exposure?",
     "o": [
       "Ankylosing spondylitis; start a TNF inhibitor",
       "Tuberculous sacroiliitis",
-      "Brucellosis; combination antibiotics for at least 6 weeks",
+      "Brucellosis",
       "Septic sacroiliitis from Staphylococcus aureus; IV flucloxacillin",
       "Pyogenic sacroiliitis due to Staphylococcus aureus"
     ],
@@ -6231,7 +6231,7 @@ const QUESTIONS = [
   },
   {
     "id": 446,
-    "s": "A patient with confirmed PMR has no symptoms of GCA. What is the usual initial prednisolone and tapering strategy?",
+    "s": "What is the usual initial prednisolone dose and tapering approach for polymyalgia rheumatica?",
     "o": [
       "60 mg initially; taper by 10 mg every week to 10 mg, then stop after four weeks",
       "5 mg initially; increase by 2.5 mg each week until symptoms resolve, then maintain for six months",
@@ -6483,11 +6483,11 @@ const QUESTIONS = [
   },
   {
     "id": 464,
-    "s": "A 32-year-old woman has painful bilateral ankle periarthritis, erythema nodosum and fever. Chest radiograph shows bilateral hilar lymphadenopathy. What is the most likely diagnosis and outlook?",
+    "s": "What is the most likely diagnosis in a patient with bilateral ankle periarthritis, erythema nodosum and bilateral hilar lymphadenopathy?",
     "o": [
       "SAPHO syndrome",
       "Reactive arthritis following a preceding gastrointestinal infection",
-      "Löfgren’s syndrome; usually self-limiting, treated with NSAIDs",
+      "Löfgren’s syndrome",
       "Tuberculosis with hilar lymphadenopathy, requiring anti-TB therapy",
       "Lymphoma, requiring urgent biopsy of the hilar nodes"
     ],

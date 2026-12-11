@@ -3520,7 +3520,7 @@ const QUESTIONS = [
       "Two unexplained miscarriages before 10 weeks, without meeting the three-loss threshold",
       "Any history of infertility or one miscarriage, regardless of gestational age",
       "A single episode of mild pre-eclampsia, irrespective of gestational age",
-      "Delivery before 37 weeks for any obstetric indication, including spontaneous preterm labour",
+      "Delivery before 37 weeks for any obstetric indication, including spontaneous preterm labour or fetal growth restriction",
       "≥3 early losses, fetal death ≥10 weeks, or severe placental disease causing delivery <34 weeks."
     ],
     "a": 4,

@@ -1294,7 +1294,7 @@ const QUESTIONS = [
       "Hepatitis C should be treated with a methotrexate-based combination before antivirals",
       "A positive RF mandates urgent renal biopsy to exclude cryoglobulinaemic glomerulonephritis",
       "Hydroxychloroquine should be started immediately to prevent erosive arthritis",
-      "RF can occur in chronic infection, other autoimmune disease and older adults, and is not",
+      "RF can occur in chronic infection, other autoimmune disease and older adults, and is not diagnostic without a compatible clinical picture",
       "The RF titre should be rechecked after stopping all antiviral therapy"
     ],
     "a": 3,

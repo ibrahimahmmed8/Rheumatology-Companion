@@ -46,7 +46,7 @@ const QUESTIONS = [
     "s": "A patient with active rheumatoid synovitis has pannus formation and marginal erosions. Which cellular interaction most directly drives osteoclastogenesis at the inflamed joint margin?",
     "o": [
       "IL-4 binding to B-cell receptors",
-      "RANKL from synovial cells and lymphocytes activates osteoclast precursors",
+      "RANKL-driven osteoclast precursor activation",
       "C5a binding to erythrocytes",
       "Type I interferon suppressing macrophage differentiation",
       "IL-10 binding to osteoblasts"
@@ -353,7 +353,7 @@ const QUESTIONS = [
     "id": 26,
     "s": "A 48-year-old woman with erosive RA develops new gait instability, hand clumsiness and hyperreflexia. Cervical movement provokes paraesthesia. What is the most urgent investigation?",
     "o": [
-      "MRI of the cervical spine with urgent spinal assessment",
+      "Urgent cervical-spine MRI and specialist assessment",
       "A plain chest radiograph",
       "Routine DEXA bone densitometry",
       "An elective outpatient foot ultrasound",
@@ -424,7 +424,7 @@ const QUESTIONS = [
     "s": "A 24-year-old with SLE taking 400 mg hydroxychloroquine daily weighs 48 kg and has eGFR 40 mL/min/1.73 m2. Which long-term safety concern needs particular attention?",
     "o": [
       "Ototoxicity caused by concurrent low-dose folate supplementation",
-      "Retinal toxicity due to high weight-adjusted dose and renal impairment",
+      "Dose-related retinal toxicity, amplified by renal impairment",
       "New rheumatoid nodules related to hydroxychloroquine",
       "Permanent neutrophilia from chronic hydroxychloroquine use",
       "Rapid urate nephropathy secondary to hydroxychloroquine"
@@ -748,7 +748,7 @@ const QUESTIONS = [
       "No additional cardiovascular evaluation is needed before starting",
       "All JAK inhibitors reduce the risk of venous thrombosis",
       "No baseline infection screening is necessary before starting",
-      "Increased risks of major cardiovascular events, malignancy and thrombosis with JAK inhibitors",
+      "JAK inhibitors increase MACE, malignancy and thrombosis risks",
       "Live vaccines are considered safe to give during treatment"
     ],
     "a": 3,
@@ -789,7 +789,7 @@ const QUESTIONS = [
     "o": [
       "Secreted immunoglobulins that circulate and directly neutralise TNF",
       "Nuclear transcription factors that directly bind DNA",
-      "Intracellular tyrosine kinases that transmit signals from type I and II cytokine receptors",
+      "Intracellular kinases transmitting signals from multiple cytokine receptors",
       "Cell-surface integrins mediating leukocyte adhesion",
       "Extracellular proteases primarily responsible for cartilage collagen breakdown"
     ],
@@ -833,7 +833,7 @@ const QUESTIONS = [
       "Direct blockade of the interleukin-6 receptor",
       "Selective JAK1 and JAK3 catalytic inhibition",
       "Targeted B-cell depletion through anti-CD20 binding",
-      "A CTLA-4-immunoglobulin fusion protein that blocks CD80/86–CD28 co-stimulation of T cells"
+      "CTLA-4–Ig blocks CD80/86 co-stimulation of T cells"
     ],
     "a": 4,
     "e": "Abatacept binds CD80/CD86 on antigen-presenting cells, preventing CD28-mediated T-cell activation; it has a relatively favourable serious-infection profile and is effective particularly in high-titre ACPA-positive RA.",
@@ -889,7 +889,7 @@ const QUESTIONS = [
       "To increase anti-infliximab antibody formation",
       "To neutralise circulating TNF independently",
       "To prevent infusion reactions through direct antihistamine action",
-      "It reduces formation of anti-drug antibodies, improving drug survival and efficacy"
+      "It reduces anti-drug antibodies and improves infliximab persistence"
     ],
     "a": 4,
     "e": "Chimeric and humanised monoclonal antibodies are immunogenic; combining with a csDMARD lowers anti-drug antibody formation and improves outcomes. Low trough level with antibodies means switch within class; adequate trough without response means switch mechanism.",
@@ -956,7 +956,7 @@ const QUESTIONS = [
     "s": "A patient on methotrexate 20 mg weekly has routine bloods showing ALT 118 U/L (previously 35 U/L) with normal bilirubin and albumin. She feels well. What is the most appropriate action?",
     "o": [
       "Add an IL-17 or IL-23 inhibitor",
-      "Withhold methotrexate, discuss with the rheumatology team and repeat the tests promptly",
+      "Withhold methotrexate and repeat liver tests promptly",
       "Switch to subcutaneous methotrexate",
       "Reduce or withhold ciclosporin and manage blood pressure",
       "Withhold further rituximab and consider an alternative DMARD"
@@ -1012,7 +1012,7 @@ const QUESTIONS = [
     "s": "A 52-year-old woman with severe psoriatic arthritis on ciclosporin has a sustained creatinine rise of 35% above baseline on two tests a week apart, with BP 152/94 mmHg. What is the most appropriate action?",
     "o": [
       "Withhold further rituximab and discuss immunoglobulin replacement",
-      "Reduce or withhold ciclosporin, manage blood pressure and discuss with the specialist team",
+      "Reduce or withhold ciclosporin and address blood pressure",
       "Urgent management for suspected septic arthritis while cultures are pending",
       "Stop the TNF inhibitor and seek neurological evaluation",
       "Withhold methotrexate and repeat tests promptly"
@@ -1027,7 +1027,7 @@ const QUESTIONS = [
     "o": [
       "Peripheral neuropathy requiring routine nerve-conduction studies",
       "Retinal toxicity requiring annual ophthalmology review",
-      "Gonadal toxicity and infertility; discuss fertility preservation before treatment when feasible",
+      "Gonadal toxicity; discuss fertility preservation before treatment",
       "Reversible nausea alone, with no important long-term toxicity",
       "Injection-site reactions and diverticular perforation"
     ],
@@ -1053,7 +1053,7 @@ const QUESTIONS = [
     "id": 76,
     "s": "A patient with RA on tocilizumab has 3 days of left iliac fossa pain and feels unwell. Temperature is 37.4°C and CRP is 4 mg/L. What is the most important consideration?",
     "o": [
-      "Tocilizumab can mask infection; consider diverticulitis or bowel perforation despite a low CRP.",
+      "Tocilizumab masks inflammation; consider diverticulitis or perforation despite low CRP",
       "Reactivation of latent tuberculosis presenting as mesenteric lymphadenopathy",
       "Hepatitis B reactivation presenting with jaundice",
       "Methotrexate-induced hepatotoxicity requiring immediate cessation",
@@ -1085,7 +1085,7 @@ const QUESTIONS = [
       "Switch immediately to a biologic with a different mechanism",
       "Increase the biologic dose to compensate for reduced efficacy",
       "Stop all treatment including hydroxychloroquine and glucocorticoids abruptly",
-      "Withhold the biologic during serious infection; do not abruptly stop chronic glucocorticoids."
+      "Withhold biologic; continue chronic glucocorticoids without abrupt withdrawal"
     ],
     "a": 4,
     "e": "Severe infection requiring hospital admission or IV antimicrobials generally warrants temporarily withholding biologic/targeted therapy and most csDMARDs; hydroxychloroquine can usually continue, and chronic prednisolone should not be abruptly stopped (assess for adrenal suppression).",
@@ -1110,7 +1110,7 @@ const QUESTIONS = [
     "s": "What are the key principles of long-term glucocorticoid use in inflammatory rheumatic disease?",
     "o": [
       "Discontinue after 3 months without reassessing disease activity",
-      "Use the lowest effective dose for the shortest time and taper gradually after prolonged use",
+      "Use the lowest effective dose for the shortest time, then taper gradually",
       "Use the maximum tolerated dose until remission, then stop abruptly",
       "Influenza vaccination is the only vaccine relevant during therapy",
       "Switch all patients to alternate-day dosing from the outset"
@@ -1166,7 +1166,7 @@ const QUESTIONS = [
     "s": "Before starting a TNF inhibitor, a 40-year-old woman has a positive interferon-gamma release assay. Chest radiograph is normal and she has no symptoms. What is the most appropriate plan?",
     "o": [
       "Start the TNF inhibitor immediately since the radiograph is normal",
-      "Treat latent TB before TNF inhibition; start the biologic after at least 1 month of preventive treatment.",
+      "Treat latent TB before TNF inhibition; start biologic after at least 1 month of prophylaxis",
       "Investigate for Whipple disease rather than latent TB",
       "Repeat the IGRA in three months before deciding",
       "Withhold the TNF inhibitor permanently, because a positive IGRA is an absolute contraindication"
@@ -1183,7 +1183,7 @@ const QUESTIONS = [
       "Baseline echocardiography in everyone without reviewing cardiac history",
       "Serum ACE level and chest radiograph to screen for occult sarcoidosis",
       "Serum free light chains and a bone marrow biopsy",
-      "Screen HBV, HCV, HIV and latent TB; obtain baseline FBC, renal and liver function."
+      "Screen HBV/HCV/HIV/TB and check baseline FBC, renal and liver function"
     ],
     "a": 4,
     "e": "Full pre-biologic checklist: TB (IGRA +/- CXR), HBsAg/anti-HBc/HCV, HIV, VZV IgG if no history, FBC/U&E/LFTs, immunoglobulins (rituximab), lipids (IL-6R/JAKi), pregnancy plans/contraception, cancer history, heart failure (avoid TNFi in NYHA III-IV), diverticulitis caution (IL- 6R/JAKi), VTE/CV risk (JAKi), and vaccinations up to date.",
@@ -1294,7 +1294,7 @@ const QUESTIONS = [
       "Hepatitis C should be treated with a methotrexate-based combination before antivirals",
       "A positive RF mandates urgent renal biopsy to exclude cryoglobulinaemic glomerulonephritis",
       "Hydroxychloroquine should be started immediately to prevent erosive arthritis",
-      "RF can occur in chronic infection, other autoimmune disease and older adults, and is not diagnostic without a compatible clinical picture",
+      "RF is nonspecific; HCV, other autoimmune disease and ageing can cause positivity without RA",
       "The RF titre should be rechecked after stopping all antiviral therapy"
     ],
     "a": 3,
@@ -1518,7 +1518,7 @@ const QUESTIONS = [
       "Proactive assessment of cardiovascular and metabolic risk, obesity, mood and smoking",
       "Treat hyperlipidaemia with no additional formal CV risk calculation",
       "Repeat CV risk assessment once, at RA diagnosis, then leave unreviewed",
-      "Use a national risk tool that includes RA (such as QRISK3), reassess regularly, and control disease",
+      "Use an RA-inclusive risk tool, reassess regularly and control inflammation",
       "Avoid statins in RA because of the inflammation-related “lipid paradox”"
     ],
     "a": 3,
@@ -1588,7 +1588,7 @@ const QUESTIONS = [
       "Serum urate and 24-hour urinary urate excretion",
       "DAS28 and CRP trend over the preceding 3 months only",
       "HLA-B27 status and family history of spondyloarthritis",
-      "Review infection history, glucocorticoid exposure, vaccination status, comorbidities and the infection risk of the proposed therapy",
+      "Review infection history, steroid exposure, vaccines, comorbidities and treatment-specific risk",
       "Serum immunoglobulin levels alone as a complete infection-risk assessment"
     ],
     "a": 3,
@@ -1644,7 +1644,7 @@ const QUESTIONS = [
       "Fat metaplasia and ankylosis alone define active inflammation; bone-marrow oedema is irrelevant",
       "NSAID response alone confirms active sacroiliitis",
       "Any bone-marrow oedema confirms axial SpA and warrants biologic treatment",
-      "A small focus of oedema may be mechanical or postpartum and is not diagnostic without supportive features",
+      "Small postpartum oedema may be mechanical; it does not diagnose axial SpA",
       "Synovitis or capsulitis alone defines active sacroiliitis without bone-marrow oedema"
     ],
     "a": 3,
@@ -1781,7 +1781,7 @@ const QUESTIONS = [
     "id": 128,
     "s": "A 62-year-old man with long-standing ankylosing spondylitis has an early diastolic murmur at the left sternal edge and a PR interval of 240 ms. Which pathology best explains both findings?",
     "o": [
-      "Aortitis with aortic root dilatation and fibrosis extending into the conduction system",
+      "Aortic-root dilatation with conduction-system fibrosis from aortitis",
       "Mitral valve prolapse with a mid-systolic click",
       "Rheumatic mitral stenosis from childhood streptococcal infection",
       "Hereditary haemochromatosis",
@@ -1909,7 +1909,7 @@ const QUESTIONS = [
     "o": [
       "Subchondral cyst formation without bone resorption",
       "Periarticular osteopenia with marginal erosions",
-      "Bone resorption at the distal end with proliferative new bone at the base of the adjacent phalanx",
+      "Distal bone resorption with adjacent-base new bone formation",
       "Central erosion with surrounding osteophyte formation (a “gull-wing” deformity)",
       "Punched-out erosions with overhanging sclerotic margins"
     ],
@@ -2107,7 +2107,7 @@ const QUESTIONS = [
       "Below 600 micromol/L, since gout rarely needs stricter control",
       "The same target applies regardless of tophi or flare frequency",
       "Below 300 micromol/L for every patient, irrespective of disease severity",
-      "Below 360 micromol/L for most patients; consider below 300 micromol/L for tophi or frequent flares"
+      "Target <360 µmol/L; consider <300 µmol/L with tophi or frequent flares"
     ],
     "a": 4,
     "e": "Titrate ULT to <360 micromol/L (6 mg/dL) for most, with a lower target <300 micromol/L (5 mg/dL) for tophi, chronic gouty arthritis or ongoing frequent flares.",
@@ -2131,11 +2131,11 @@ const QUESTIONS = [
     "id": 153,
     "s": "A 54-year-old man presents 6 hours into an acute gout flare of the first MTP joint. eGFR is 85 and he takes no interacting drugs. Which colchicine regimen is preferred?",
     "o": [
-      "2 mg three times daily for 5 days, then stopped abruptly",
-      "1 mg, followed 1 hour later by 0.5 mg on day 1, then low dose until the flare settles",
-      "High-dose colchicine, 1 mg every 2 hours until diarrhoea occurs (historical regimen)",
-      "Intravenous colchicine, preferred for rapid relief",
-      "500 micrograms twice daily for 2 weeks regardless of response"
+      "2 mg three times daily for five days, then stop treatment",
+      "Use low-dose colchicine: 1 mg, then 0.5 mg one hour later on day 1",
+      "1 mg every two hours until diarrhoea develops, a historical high-dose regimen",
+      "Intravenous colchicine for rapid relief in uncomplicated acute gout",
+      "500 micrograms twice daily for two weeks, regardless of clinical response"
     ],
     "a": 1,
     "e": "Low-dose colchicine is as effective as older high-dose regimens with far fewer adverse effects, and works best within 12-24 hours of onset. Alternatives: NSAID with PPI, short oral GC course, or joint aspiration/injection.",
@@ -2243,11 +2243,11 @@ const QUESTIONS = [
     "id": 161,
     "s": "A man aged 44-52 (or a woman aged 41-42) has early-onset or polyarticular CPPD, sometimes with firm 2nd/3rd MCP swelling, hook-like osteophytes, chondrocalcinosis, diabetes and raised liver enzymes. Which investigations are most appropriate to find an underlying cause?",
     "o": [
-      "Serum ACE and chest radiograph to screen for sarcoidosis",
-      "Rheumatoid factor and anti-CCP antibodies, assuming inflammatory arthritis",
-      "Serum urate and 24-hour urinary urate excretion, assuming underlying gout",
-      "Calcium, PTH, magnesium, phosphate, ALP, ferritin and transferrin saturation; consider HFE genotyping if iron indices are raised",
-      "ANA and complement levels, assuming an underlying connective tissue disease"
+      "Check serum ACE and chest radiography for evidence of sarcoidosis",
+      "Order rheumatoid factor and anti-CCP to assess possible coexisting rheumatoid arthritis",
+      "Measure serum urate and urinary urate excretion to investigate possible gout",
+      "Check Ca/PTH, Mg, phosphate, ALP and iron indices; consider HFE testing",
+      "Check ANA and complement levels for connective tissue disease"
     ],
     "a": 3,
     "e": "Early-onset or florid polyarticular CPPD warrants screening for hyperparathyroidism, haemochromatosis, hypomagnesaemia (including Gitelman syndrome) and hypophosphatasia (low ALP); familial CPPD (ANKH variants) is another cause. Haemochromatosis arthropathy classically causes 2nd/3rd MCP hook osteophytes with raised transferrin saturation. A useful sign on examination is “boxing-glove”-like diffuse hand/wrist swelling in acute CPPD-related inflammation; ultrasound may show a hyperechoic band paralleling the cartilage surface (“tram-lines”), distinct from the double- contour sign of gout.",
@@ -2330,7 +2330,7 @@ const QUESTIONS = [
       "No benefit over placebo in any trial",
       "A permanent disease-modifying effect with repeated injections",
       "Routinely recommended every 4 weeks for maintenance",
-      "It gives short-term relief, particularly for a flare with effusion, once infection is excluded",
+      "Short-term relief for effusive flares, after excluding joint infection",
       "Injection is contraindicated whenever radiographic OA is present"
     ],
     "a": 3,
@@ -2343,7 +2343,7 @@ const QUESTIONS = [
     "o": [
       "A topical NSAID",
       "Clearly superior to physiotherapy for degenerative meniscal tears",
-      "It is not used for OA pain because it is no better than sham surgery",
+      "Not recommended for OA pain; no benefit over sham surgery",
       "Recommended first-line for all patients with mechanical symptoms",
       "Effective for diffuse OA pain without mechanical locking"
     ],
@@ -2383,7 +2383,7 @@ const QUESTIONS = [
     "id": 171,
     "s": "A 61-year-old woman has erosive hand OA with central erosions and gull-wing deformities. She asks about disease-modifying drugs. What is the correct advice?",
     "o": [
-      "Conventional and biologic DMARDs are not effective and are not used for hand OA",
+      "DMARDs are not recommended for erosive hand OA",
       "Methotrexate is first-line and reliably halts erosive progression",
       "Hydroxychloroquine reliably reduces pain and erosive progression (the HERO trial)",
       "TNF inhibitors are effective and licensed for erosive hand OA",
@@ -2412,7 +2412,7 @@ const QUESTIONS = [
     "s": "A patient with knee OA asks whether glucosamine will slow progression. What is the best advice?",
     "o": [
       "Strongly recommended, with clear evidence of slowed radiographic progression",
-      "Evidence is inconsistent and it is not recommended as a treatment for OA",
+      "Evidence is inconsistent; glucosamine is not recommended for OA",
       "Effective for rapid symptom relief within days",
       "Proven to reduce the need for future joint replacement",
       "A topical NSAID as a disease-modifying substitute for glucosamine"
@@ -2509,7 +2509,7 @@ const QUESTIONS = [
     "id": 180,
     "s": "A 40-year-old man has 6 months of low back pain. Inflammatory markers and examination are normal, there are no red flags, and he has marked fear-avoidance and deconditioning. What is most appropriate?",
     "o": [
-      "Explain the pain mechanism, support graded activity and rehabilitation, and address psychosocial factors",
+      "Graded activity, rehabilitation and attention to psychosocial factors",
       "Urgent MRI of the lumbar spine to exclude structural pathology",
       "Strict bed rest until symptoms fully resolve",
       "Long-term opioid therapy titrated to pain scores",
@@ -2845,7 +2845,7 @@ const QUESTIONS = [
     "id": 204,
     "s": "A 72-year-old woman has a painful acute L1 osteoporotic compression fracture. What does early management involve, and when is vertebral augmentation appropriate?",
     "o": [
-      "Analgesia and mobilisation; augmentation only for severe persistent pain at a recent fracture",
+      "Analgesia and mobilisation; consider augmentation only for persistent severe pain",
       "Long-term daily calcitonin for pain control",
       "Immediate vertebroplasty for acute compression fractures, without grading severity first",
       "Strict bed rest for 6 weeks to allow fracture healing",
@@ -2874,7 +2874,7 @@ const QUESTIONS = [
     "s": "What does FRAX estimate?",
     "o": [
       "The lifetime risk of any fracture",
-      "The 10-year probability of a major osteoporotic fracture and of hip fracture",
+      "Ten-year probabilities of major osteoporotic and hip fracture",
       "The current T-score adjusted for age",
       "The probability of fracture within 5 years",
       "BMD, without clinical risk factors"
@@ -2961,7 +2961,7 @@ const QUESTIONS = [
       "Switch to denosumab at 5 years without reviewing ongoing risk",
       "Continue if a DXA scan shows further bone loss during a planned holiday",
       "A drug holiday is not considered appropriate once bisphosphonate treatment has started",
-      "Continue if fracture risk remains high; consider a holiday only after 5 years if risk is low."
+      "Continue if risk remains high; consider a holiday after 5 years if low"
     ],
     "a": 4,
     "e": "After 5 years oral (3 years IV), continuation is generally advised for those at higher risk; otherwise a holiday with reassessment at ~2 years (or sooner after a new fracture) is reasonable. Denosumab has no holiday.",
@@ -3156,7 +3156,7 @@ const QUESTIONS = [
       "A malar rash plus photosensitivity, with no minimum point threshold",
       "Any single positive autoantibody, with no entry criterion",
       "Four of eleven clinical and immunological criteria, with no weighting",
-      "ANA ≥1:80 is the entry criterion; score ≥10 including at least one clinical criterion.",
+      "ANA ≥1:80 entry; ≥10 points, including ≥1 clinical criterion",
       "A SLEDAI score of 4 or more, with no serological requirement"
     ],
     "a": 3,
@@ -3517,11 +3517,11 @@ const QUESTIONS = [
     "id": 252,
     "s": "Which obstetric complications meet the clinical criteria for APS?",
     "o": [
-      "Two unexplained miscarriages before 10 weeks, sufficient on its own",
-      "Any history of infertility or a single miscarriage at any gestation",
-      "A single episode of pre-eclampsia at any gestation, however mild",
-      "Delivery before 37 weeks for any obstetric indication",
-      "APS obstetric criteria: ≥3 early miscarriages, fetal death ≥10 weeks, or delivery <34 weeks for severe placental disease."
+      "Two unexplained miscarriages before 10 weeks, without meeting the three-loss threshold",
+      "Any history of infertility or one miscarriage, regardless of gestational age",
+      "A single episode of mild pre-eclampsia, irrespective of gestational age",
+      "Delivery before 37 weeks for any obstetric indication, including spontaneous preterm labour",
+      "≥3 early miscarriages, fetal death ≥10 weeks, or severe placental disease causing delivery <34 weeks"
     ],
     "a": 4,
     "e": "These are the revised Sapporo (Sydney) clinical criteria. Exclude maternal anatomical/hormonal causes and parental chromosomal abnormalities for recurrent early loss. The 2023 ACR/EULAR APS classification criteria weight severe early pre-eclampsia/placental insufficiency before 34 weeks most highly.",
@@ -3573,7 +3573,7 @@ const QUESTIONS = [
     "id": 256,
     "s": "A woman with known APS develops renal failure, livedo, confusion and thrombocytopenia over 5 days, with microthrombi on skin biopsy. What is the first-line treatment?",
     "o": [
-      "Anticoagulation plus high-dose glucocorticoids plus plasma exchange and/or IVIG",
+      "Anticoagulation plus glucocorticoids and plasma exchange or IVIG",
       "Anticoagulation, with no immunosuppression given",
       "High-dose glucocorticoids, without anticoagulation",
       "Plasma exchange, without anticoagulation or glucocorticoids",
@@ -3715,7 +3715,7 @@ const QUESTIONS = [
     "o": [
       "Highest risk: longstanding limited cutaneous disease with anti-centromere antibody; avoid ACE",
       "ACE inhibitors are given prophylactically to all anti-RNA polymerase III-positive patients",
-      "Renal-crisis risk is highest in early diffuse disease; treat established crisis with an ACE inhibitor, not prophylaxis.",
+      "Early diffuse disease; treat established crisis with ACE inhibition, not prophylaxis",
       "Treat with an ARB rather than an ACE inhibitor, as ARBs act more quickly",
       "Stop the ACE inhibitor immediately if creatinine rises after starting it"
     ],
@@ -3867,7 +3867,7 @@ const QUESTIONS = [
     "id": 277,
     "s": "What are the cardinal features of Sjogren’s disease?",
     "o": [
-      "Dry eyes and dry mouth due to lymphocytic infiltration of exocrine glands",
+      "Sicca symptoms from lymphocytic exocrine-gland infiltration",
       "Symmetrical peripheral synovitis with morning stiffness",
       "Progressive proximal muscle weakness with a raised CK",
       "Raynaud’s phenomenon with digital ulceration",
@@ -3911,7 +3911,7 @@ const QUESTIONS = [
     "o": [
       "ACE inhibitors and ARBs",
       "Topical beta-blockers for glaucoma",
-      "Anticholinergic drugs, sedating antihistamines and tricyclic antidepressants",
+      "Anticholinergics, sedating antihistamines and tricyclics",
       "Methotrexate",
       "Hydroxychloroquine"
     ],
@@ -3953,7 +3953,7 @@ const QUESTIONS = [
     "o": [
       "Start immunosuppression empirically for fatigue without assessing other contributors",
       "Use high-dose glucocorticoids as first-line treatment",
-      "Do not use systemic immunosuppression for fatigue or arthralgia alone; manage symptoms and assess for objective inflammatory disease",
+      "No systemic immunosuppression for fatigue/arthralgia alone; assess for objective inflammation",
       "Start biologic therapy as first-line treatment for arthralgia without synovitis",
       "Start methotrexate immediately for fatigue before other assessment"
     ],
@@ -4035,7 +4035,7 @@ const QUESTIONS = [
     "id": 289,
     "s": "A patient with suspected inflammatory myositis has a normal CK. Does this exclude myositis?",
     "o": [
-      "A normal CK does not exclude myositis; review weakness, other enzymes, MRI, EMG, antibodies",
+      "Normal CK does not exclude myositis; assess clinically and investigate further",
       "Yes; a normal CK makes myositis very unlikely, outweighing other features",
       "Yes, provided EMG is also normal",
       "No, but only if the patient also has a rash",
@@ -4233,7 +4233,7 @@ const QUESTIONS = [
     "o": [
       "Stop glucocorticoids until biopsy is performed",
       "Delay biopsy for at least 4 weeks",
-      "Arrange urgent ultrasound and/or temporal artery biopsy; biopsy can remain informative after treatment starts",
+      "Urgent ultrasound/biopsy; glucocorticoids do not immediately negate biopsy value",
       "A negative biopsy at this stage reliably excludes GCA",
       "Do not perform biopsy once glucocorticoids have started"
     ],
@@ -4359,7 +4359,7 @@ const QUESTIONS = [
     "o": [
       "Stop glucocorticoids immediately and start methotrexate",
       "Increase glucocorticoids indefinitely without a planned taper",
-      "Return to the last effective prednisolone dose for 2–4 weeks, then taper more slowly.",
+      "Return to the last effective dose, then taper more slowly",
       "Switch to a TNF inhibitor",
       "Start an IL-1 inhibitor as first-line treatment"
     ],
@@ -4385,7 +4385,7 @@ const QUESTIONS = [
     "id": 314,
     "s": "In Takayasu arteritis, what treatment is generally recommended alongside glucocorticoids to reduce relapse and steroid exposure?",
     "o": [
-      "A conventional steroid-sparing immunosuppressant, selected according to the patient and disease",
+      "Add a conventional steroid-sparing immunosuppressant",
       "Glucocorticoid monotherapy indefinitely",
       "Anticoagulation as the sole disease-modifying treatment",
       "Antibiotics as routine long-term treatment",
@@ -4400,7 +4400,7 @@ const QUESTIONS = [
     "s": "A 29-year-old man of Turkish origin has recurrent oral and genital ulcers and erythema nodosum-like lesions. What is required for classification of Behcet’s disease under the International Study Group criteria?",
     "o": [
       "Recurrent genital ulceration, treated as sufficient on its own",
-      "ISG: recurrent oral ulcers plus two of genital, eye, skin or pathergy criteria.",
+      "Recurrent oral ulcers plus two of genital, ocular, skin or pathergy criteria",
       "A positive pathergy test is sufficient for classification",
       "HLA-B*51 positivity, with no clinical feature required",
       "Recurrent oral ulceration, with no additional criterion needed"
@@ -4499,7 +4499,7 @@ const QUESTIONS = [
     "o": [
       "Standard-dose oral glucocorticoids alone",
       "Methotrexate with glucocorticoids",
-      "Glucocorticoids plus rituximab or cyclophosphamide, using an appropriately reduced glucocorticoid regimen",
+      "Glucocorticoids plus rituximab or cyclophosphamide; use reduced-dose steroids",
       "Rituximab maintenance without induction therapy",
       "Azathioprine with glucocorticoids as first-line induction"
     ],
@@ -4723,7 +4723,7 @@ const QUESTIONS = [
     "o": [
       "NLRP3 sequencing with IL-1 blockade",
       "Antiphospholipid antibody testing, treating with anticoagulation",
-      "ADA2 enzyme activity and genetics; treat with a TNF inhibitor",
+      "Test ADA2 activity/genetics; treat with TNF inhibition",
       "ANCA testing with cyclophosphamide",
       "ANCA testing, treating with cyclophosphamide"
     ],
@@ -4879,7 +4879,7 @@ const QUESTIONS = [
       "Urgent surgical debridement, given suspicion of deep infection",
       "Reassurance and routine follow-up in 2 weeks, since radiographs are normal",
       "Compression bandaging, continuing normal weight-bearing",
-      "Acute Charcot foot: immediate offloading in a total contact cast and urgent MDT referral"
+      "Immediate total-contact offloading and urgent MDT referral for acute Charcot foot"
     ],
     "a": 4,
     "e": "Acute Charcot foot can present with normal radiographs; a temperature difference >2 degrees C in a neuropathic foot should be treated as Charcot until proven otherwise. Immediate offloading (total contact cast or walker, often 3-6+ months) prevents collapse and rocker-bottom deformity; MRI shows early marrow oedema.",
@@ -5044,7 +5044,7 @@ const QUESTIONS = [
     "s": "A 7-year-old girl has recurrent anterior uveitis, bilateral knee synovitis since age 3 and a positive ANA. What is the most important ongoing screening requirement?",
     "o": [
       "Annual chest radiograph for TB screening",
-      "Young ANA-positive oligo-JIA needs frequent slit-lamp screening, often 3-monthly.",
+      "Frequent slit-lamp screening, often every 3 months",
       "DEXA scanning every 6 months",
       "Screening only if uveitis symptoms develop",
       "Annual urinalysis for nephritis"
@@ -5099,11 +5099,11 @@ const QUESTIONS = [
     "id": 365,
     "s": "A 3-year-old boy has 6 days of fever, bilateral non-purulent conjunctivitis, red cracked lips, a polymorphous rash, cervical lymphadenopathy and oedema of the hands. What is the most appropriate treatment?",
     "o": [
-      "Oral antibiotics for presumed streptococcal infection",
-      "IVIG 2 g/kg with aspirin, ideally within 10 days of fever onset",
-      "Oral prednisolone, without IVIG",
-      "Supportive care, since the illness is usually self-limiting",
-      "IL-1 blockade with canakinumab or anakinra"
+      "Oral antibiotics for presumed streptococcal infection, without treating the vasculitis",
+      "IVIG 2 g/kg plus aspirin within 10 days of fever onset",
+      "Oral prednisolone alone, reserving IVIG for patients with coronary complications",
+      "Supportive care alone, because the illness is usually self-limiting",
+      "IL-1 blockade with canakinumab or anakinra, rather than standard initial therapy"
     ],
     "a": 1,
     "e": "Kawasaki disease is treated to reduce coronary aneurysm risk (15-25% untreated, 4-5% treated); corticosteroids are added for high-risk patients (Kobayashi score, infants, aneurysms at diagnosis). Echocardiography at diagnosis, 1-2 weeks and 4-6 weeks; IVIG resistance (10-20%) is treated with a second IVIG dose, GC, infliximab, ciclosporin or anakinra.",
@@ -5256,7 +5256,7 @@ const QUESTIONS = [
       "Neisseria gonorrhoeae; start IV ceftriaxone empirically in this age group",
       "Coagulase-negative staphylococci; start oral flucloxacillin",
       "Mycobacterium tuberculosis; await culture before any antibiotic",
-      "Staphylococcus aureus; aspirate the joint and take blood cultures, then start IV flucloxacillin",
+      "S. aureus; aspirate, culture and start IV flucloxacillin",
       "Streptococcus pyogenes; start IV benzylpenicillin"
     ],
     "a": 3,
@@ -5285,7 +5285,7 @@ const QUESTIONS = [
       "Treat the hypotension first, deferring cultures and antibiotics until stable",
       "Give oral antibiotics, since IV access may be difficult in shock",
       "Delay antibiotics until surgical review confirms the diagnosis",
-      "Take blood and joint cultures rapidly if feasible, but do not delay antibiotics and resuscitation"
+      "Take cultures promptly; do not delay antibiotics or resuscitation"
     ],
     "a": 4,
     "e": "In sepsis, Sepsis-6 resuscitation and antibiotics take priority; in stable patients, aspiration before antibiotics improves culture yield. Image-guided aspiration should not delay antibiotics; urgent orthopaedic washout and consider an MRSA-active agent in healthcare-associated cases.",
@@ -5743,7 +5743,7 @@ const QUESTIONS = [
     "id": 411,
     "s": "A woman with lupus nephritis on mycophenolate plans pregnancy. What is the most appropriate approach?",
     "o": [
-      "Switch MMF to azathioprine; stop MMF at least 6 weeks before conception.",
+      "Switch to azathioprine; stop MMF at least 6 weeks before conception",
       "Continue mycophenolate unchanged, provided disease remains quiescent",
       "Switch to cyclophosphamide instead of azathioprine before conception",
       "Stop mycophenolate with no replacement immunosuppressant",
@@ -5926,7 +5926,7 @@ const QUESTIONS = [
     "s": "A patient has widespread pain for more than 3 months, fatigue, unrefreshing sleep and cognitive symptoms. Examination shows tenderness but no synovitis or objective muscle weakness. Which approach is most appropriate?",
     "o": [
       "Escalate immunosuppression for presumed occult synovitis",
-      "Clinical diagnosis; multimodal care with education, exercise and sleep management",
+      "Clinical diagnosis; education, exercise and sleep-focused care",
       "Request whole-body MRI before making a diagnosis",
       "Prescribe long-term strong opioids as first-line treatment",
       "Repeat ANA and rheumatoid factor monthly"
@@ -6037,7 +6037,7 @@ const QUESTIONS = [
     "id": 432,
     "s": "An adult with stable RA on methotrexate receives influenza vaccination. What may improve vaccine response?",
     "o": [
-      "Hold methotrexate for up to two weeks if safe",
+      "Briefly withhold methotrexate if clinically safe",
       "Stop methotrexate permanently",
       "Give live influenza vaccine instead",
       "Double methotrexate dose that week",
@@ -6051,11 +6051,11 @@ const QUESTIONS = [
     "id": 433,
     "s": "In a patient with SLE, which findings are indications to consider kidney biopsy?",
     "o": [
-      "Only after serum creatinine has doubled",
-      "Only when proteinuria exceeds 3 g/day",
-      "No biopsy is needed if the patient feels well",
-      "Persistent proteinuria around ≥0.5 g/day (or UPCR ≥0.5 g/g), active sediment or otherwise unexplained impaired kidney function",
-      "Biopsy only if proteinuria is accompanied by nephrotic syndrome"
+      "Only after creatinine doubles from baseline or eGFR falls substantially",
+      "Only with nephrotic-range proteinuria above 3 g/day",
+      "No biopsy if asymptomatic and renal function remains stable",
+      "Persistent proteinuria ≥0.5 g/day, active sediment or unexplained renal impairment",
+      "Only when nephrotic syndrome is accompanied by oedema and hypoalbuminaemia"
     ],
     "a": 3,
     "e": "Biopsy (if safe) for persistent proteinuria of 0.5 g/day or more, an active glomerular sediment or an unexplained fall in eGFR, so both patients need a biopsy. Suspected lupus nephritis requires timely renal assessment, including renal function, urine protein quantification and sediment; Current practice conditionally recommends kidney biopsy when proteinuria exceeds 0.5 g/g (approximately 50 mg/mmol) and/or there is otherwise unexplained impaired kidney function. Histology informs class, activity, chronicity and coexisting pathology. A rise in proteinuria with an active urinary sediment warrants urgent nephrology review.",
@@ -6124,7 +6124,7 @@ const QUESTIONS = [
       "Hydroxychloroquine alone",
       "Azathioprine alone",
       "Long-term glucocorticoid monotherapy",
-      "Glucocorticoids, mycophenolate and a calcineurin inhibitor",
+      "Glucocorticoids, MMF and a calcineurin inhibitor",
       "Cyclophosphamide alone"
     ],
     "a": 3,
@@ -6165,7 +6165,7 @@ const QUESTIONS = [
     "o": [
       "A single positive ANA result",
       "One positive anticardiolipin result during an acute infection",
-      "Persistent lupus anticoagulant, anticardiolipin or anti-beta-2-glycoprotein-I on tests at least 12",
+      "Persistent LA, aCL or anti-β2GPI on tests ≥12 weeks apart",
       "A positive rheumatoid factor on two occasions",
       "A raised ESR with thrombocytopenia"
     ],
@@ -6178,7 +6178,7 @@ const QUESTIONS = [
     "s": "A patient with diffuse cutaneous systemic sclerosis develops abrupt severe hypertension, acute kidney injury and microangiopathic haemolytic anaemia. Which treatment should be started promptly?",
     "o": [
       "High-dose prednisolone alone",
-      "An ACE inhibitor, titrated promptly to control blood pressure",
+      "Start and titrate an ACE inhibitor promptly",
       "Cyclophosphamide as sole therapy",
       "Warfarin",
       "NSAID therapy"
@@ -6304,7 +6304,7 @@ const QUESTIONS = [
     "s": "A patient has a hot swollen knee and suspected septic arthritis. Which is the best immediate diagnostic step in a haemodynamically stable patient?",
     "o": [
       "Start oral antibiotics and review in one week",
-      "Aspirate for cell count, Gram stain, culture and crystals before antibiotics",
+      "Aspirate for cell count, Gram stain and culture before antibiotics",
       "Order rheumatoid factor and anti-CCP",
       "Perform an intra-articular glucocorticoid injection",
       "Wait for the CRP result before aspirating"
@@ -6346,7 +6346,7 @@ const QUESTIONS = [
     "s": "A patient with suspected inflammatory myopathy has proximal weakness and a raised CK. Which additional test is most useful to identify a myositis-specific autoantibody phenotype?",
     "o": [
       "Serum urate",
-      "Myositis antibody panel, including antisynthetase and MDA5 antibodies",
+      "Myositis-specific antibody panel, including antisynthetase and MDA5",
       "Anti-CCP alone",
       "Lupus anticoagulant",
       "Serum ACE alone"
@@ -6471,7 +6471,7 @@ const QUESTIONS = [
     "id": 463,
     "s": "A patient’s ASDAS-CRP falls from 3.6 to 2.4 twelve weeks after starting a TNF inhibitor. How should this change be interpreted?",
     "o": [
-      "A fall of 1.1 or more is clinically important improvement, although 2.4 still indicates high disease activity",
+      "A fall ≥1.1 is clinically important; ASDAS 2.4 still indicates high activity",
       "ASDAS below 2.1 is inactive disease, and any fall is a major improvement",
       "ASDAS has no validated improvement threshold",
       "A fall of less than 0.5 units qualifies as major improvement",

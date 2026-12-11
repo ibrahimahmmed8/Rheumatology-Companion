@@ -1294,7 +1294,7 @@ const QUESTIONS = [
       "Hepatitis C should be treated with a methotrexate-based combination before antivirals",
       "A positive RF mandates urgent renal biopsy to exclude cryoglobulinaemic glomerulonephritis",
       "Hydroxychloroquine should be started immediately to prevent erosive arthritis",
-      "RF is nonspecific; HCV, other autoimmune disease and ageing can cause positivity without RA",
+      "RF is nonspecific; HCV, autoimmunity and ageing can cause positivity without RA.",
       "The RF titre should be rechecked after stopping all antiviral therapy"
     ],
     "a": 3,
@@ -3521,7 +3521,7 @@ const QUESTIONS = [
       "Any history of infertility or one miscarriage, regardless of gestational age",
       "A single episode of mild pre-eclampsia, irrespective of gestational age",
       "Delivery before 37 weeks for any obstetric indication, including spontaneous preterm labour",
-      "≥3 early miscarriages, fetal death ≥10 weeks, or severe placental disease causing delivery <34 weeks"
+      "≥3 early losses, fetal death ≥10 weeks, or severe placental disease causing delivery <34 weeks."
     ],
     "a": 4,
     "e": "These are the revised Sapporo (Sydney) clinical criteria. Exclude maternal anatomical/hormonal causes and parental chromosomal abnormalities for recurrent early loss. The 2023 ACR/EULAR APS classification criteria weight severe early pre-eclampsia/placental insufficiency before 34 weeks most highly.",
@@ -4359,7 +4359,7 @@ const QUESTIONS = [
     "o": [
       "Stop glucocorticoids immediately and start methotrexate",
       "Increase glucocorticoids indefinitely without a planned taper",
-      "Return to the last effective dose, then taper more slowly",
+      "Return to the last effective dose, then taper slowly.",
       "Switch to a TNF inhibitor",
       "Start an IL-1 inhibitor as first-line treatment"
     ],
@@ -4400,7 +4400,7 @@ const QUESTIONS = [
     "s": "A 29-year-old man of Turkish origin has recurrent oral and genital ulcers and erythema nodosum-like lesions. What is required for classification of Behcet’s disease under the International Study Group criteria?",
     "o": [
       "Recurrent genital ulceration, treated as sufficient on its own",
-      "Recurrent oral ulcers plus two of genital, ocular, skin or pathergy criteria",
+      "Recurrent oral ulcers plus at least two other ISG criteria.",
       "A positive pathergy test is sufficient for classification",
       "HLA-B*51 positivity, with no clinical feature required",
       "Recurrent oral ulceration, with no additional criterion needed"
@@ -5743,7 +5743,7 @@ const QUESTIONS = [
     "id": 411,
     "s": "A woman with lupus nephritis on mycophenolate plans pregnancy. What is the most appropriate approach?",
     "o": [
-      "Switch to azathioprine; stop MMF at least 6 weeks before conception",
+      "Replace MMF with azathioprine; stop MMF ≥6 weeks pre-conception.",
       "Continue mycophenolate unchanged, provided disease remains quiescent",
       "Switch to cyclophosphamide instead of azathioprine before conception",
       "Stop mycophenolate with no replacement immunosuppressant",
@@ -6121,11 +6121,11 @@ const QUESTIONS = [
     "id": 438,
     "s": "A patient with pure class V lupus nephritis has urine protein:creatinine ratio 1.8 g/g. Which combination is generally preferred?",
     "o": [
-      "Hydroxychloroquine alone",
-      "Azathioprine alone",
-      "Long-term glucocorticoid monotherapy",
-      "Glucocorticoids, MMF and a calcineurin inhibitor",
-      "Cyclophosphamide alone"
+      "Hydroxychloroquine monotherapy without additional immunosuppression",
+      "Azathioprine monotherapy without glucocorticoids or mycophenolate",
+      "Long-term glucocorticoid monotherapy without a steroid-sparing agent",
+      "Glucocorticoids, mycophenolate and a calcineurin inhibitor",
+      "Cyclophosphamide monotherapy without glucocorticoids"
     ],
     "a": 3,
     "e": "For pure class V disease with proteinuria above 1 g/g, triple treatment may be favoured with a glucocorticoid, mycophenolate and a calcineurin inhibitor.",
@@ -6177,11 +6177,11 @@ const QUESTIONS = [
     "id": 442,
     "s": "A patient with diffuse cutaneous systemic sclerosis develops abrupt severe hypertension, acute kidney injury and microangiopathic haemolytic anaemia. Which treatment should be started promptly?",
     "o": [
-      "High-dose prednisolone alone",
-      "Start and titrate an ACE inhibitor promptly",
-      "Cyclophosphamide as sole therapy",
-      "Warfarin",
-      "NSAID therapy"
+      "High-dose prednisolone alone as initial treatment",
+      "Promptly start and titrate an ACE inhibitor",
+      "Cyclophosphamide monotherapy without renin-angiotensin blockade",
+      "Warfarin anticoagulation without blood-pressure treatment",
+      "NSAID treatment despite acute kidney injury and severe hypertension"
     ],
     "a": 1,
     "e": "Scleroderma renal crisis is a medical emergency. Start an ACE inhibitor promptly and titrate to blood-pressure control, even if creatinine initially rises. Avoid high-dose glucocorticoids where possible because they increase renal- crisis risk.",
@@ -6345,11 +6345,11 @@ const QUESTIONS = [
     "id": 454,
     "s": "A patient with suspected inflammatory myopathy has proximal weakness and a raised CK. Which additional test is most useful to identify a myositis-specific autoantibody phenotype?",
     "o": [
-      "Serum urate",
+      "Serum urate to investigate possible crystal-associated myopathy",
       "Myositis-specific antibody panel, including antisynthetase and MDA5",
-      "Anti-CCP alone",
-      "Lupus anticoagulant",
-      "Serum ACE alone"
+      "Anti-CCP antibody alone to assess for rheumatoid arthritis",
+      "Lupus anticoagulant to assess for antiphospholipid syndrome",
+      "Serum ACE alone to assess for sarcoidosis"
     ],
     "a": 1,
     "e": "A myositis antibody panel can help phenotype idiopathic inflammatory myopathy and identify clinically important associations, including antisynthetase syndrome and anti-MDA5 disease. Results must be interpreted alongside weakness pattern, CK, skin findings, lung assessment and, where needed, MRI, EMG or biopsy.",
